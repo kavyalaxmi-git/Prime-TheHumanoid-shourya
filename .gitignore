@@ -35,3 +35,6 @@ ehthumbs.db
 *.fcstd1
 *.FCBak
 *.FCStd1
+
+# agent worktrees
+.claude/worktrees/
