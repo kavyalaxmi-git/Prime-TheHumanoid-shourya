@@ -1,0 +1,33 @@
+
+=== process: steel  (ISO codes)
+mesh                                    backlash drawn  backlash made  tip clr drawn  tip clr made  radial approach  result
+--------------------------------------  --------------  -------------  -------------  ------------  ---------------  ------
+stage 1 sun-planet                      0.080           +0.080         0.200          +0.200        0.000            runs  
+stage 1 planet-ring                     0.080           +0.078         0.200          +0.198        0.002            runs  
+  ring pressed: 1.7 MPa, teeth move in                                                              0.002                  
+stage 2 sun-planet                      0.080           +0.080         0.250          +0.250        0.000            runs  
+stage 2 planet-ring                     0.080           +0.080         0.250          +0.250        0.000            runs  
+steel tolerance stack (ISO 1328 grade runout, pin true position, ring coaxiality, heat-treat distortion of the ring teeth)
+mesh                 ring distortion  radial errors wc  backlash min wc  backlash min rss  result
+-------------------  ---------------  ----------------  ---------------  ----------------  ------
+stage 1 sun-planet   -                0.0393            +0.0514          +0.0632           runs  
+stage 1 planet-ring  0.000            0.0610            +0.0356          +0.0572           runs  
+stage 2 sun-planet   -                0.0399            +0.0510          +0.0630           runs  
+stage 2 planet-ring  0.000            0.0609            +0.0357          +0.0572           runs  
+stage    coaxial  assembly (zs+zr)/n  planet-planet gap  flank growth that locks
+-------  -------  ------------------  -----------------  -----------------------
+stage 1  yes      yes                 7.01               0.0376                 
+stage 2  yes      yes                 9.97               0.0376                 
+joint                            hole/shaft drawn  clr min  clr max  clr at entry  push N  predicted   reported
+-------------------------------  ----------------  -------  -------  ------------  ------  ----------  --------
+ring-1 in housing                85/85             -0.018   +0.019   -0.018        1029    press tool          
+ring-2 in cartridge              85/85             +0.000   +0.005   +0.000                slides              
+cartridge spigot in housing      88/88             +0.012   +0.069   +0.012                slides              
+61813 OD in cartridge bore       85/85             +0.003   +0.040   +0.003                slides              
+61813 bore on carrier-2 hubs     65/65             -0.021   +0.007   -0.021        1737    press tool          
+HK0810 cup in planet bore        12/12             -0.020   -0.009   -0.020        1505    press tool          
+planet pin in rear carrier (R7)  8/8               -0.028   -0.004   -0.028        7389    press tool          
+carrier front half on pins (H7)  8/8               +0.000   +0.024   +0.000                slides              
+ring-2 radial dowel d3           3/3               -0.008   +0.008   -0.008        1759    press tool          
+ring-1 radial dowel d3           3/3               -0.008   +0.008   -0.008        1164    press tool          
+cartridge dowel d4 in 4.0 slot   4/4               -0.012   +0.008   -0.012                press               

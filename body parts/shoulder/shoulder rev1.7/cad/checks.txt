@@ -1,0 +1,140 @@
+motion: the rotor turns sun-1, the planet-1 set rolls in ring-1 and turns carrier-1 and sun-2, the planet-2 set rolls in ring-2 and turns carrier-2, which is the arm flange. load: arm -> carrier-2 -> two 61813 -> cartridge -> housing -> 8 radial M3 -> rear plate -> torso
+pair clashes over 1 mm3 (screws in their tapped holes excepted): 0
+shim 0.5: chip to magnet face: 0.50 (band 0.5 to 3.0)
+shim 0.5: rotor+hex+magnet to plate gap: 0.35 (band 0.3 to 3.0)
+shim 0.5: sun-1 to carrier-1 front: 1.69 (band 0.9 to 2.1)
+shim 0.5: rotor hub to housing partition: 1.25 (band 0.9 to 2.1)
+shim 0.5: stator M4 thread in the motor: 5.32 (band 4.0 to 6.0)
+shim 1.0: chip to magnet face: 1.00 (band 0.5 to 3.0)
+shim 1.0: rotor+hex+magnet to plate gap: 0.56 (band 0.3 to 3.0)
+shim 1.0: sun-1 to carrier-1 front: 1.50 (band 0.9 to 2.1)
+shim 1.0: rotor hub to housing partition: 1.25 (band 0.9 to 2.1)
+shim 1.0: stator M4 thread in the motor: 4.82 (band 4.0 to 6.0)
+shim 1.5: chip to magnet face: 1.50 (band 0.5 to 3.0)
+shim 1.5: rotor+hex+magnet to plate gap: 0.56 (band 0.3 to 3.0)
+shim 1.5: sun-1 to carrier-1 front: 1.00 (band 0.9 to 2.1)
+shim 1.5: rotor hub to housing partition: 1.00 (band 0.9 to 2.1)
+shim 1.5: stator M4 thread in the motor: 4.32 (band 4.0 to 6.0)
+stator screw 1: plate over the head: 0.0 mm3 (band 0.0 to 1.0)
+stator screw 2: plate over the head: 0.0 mm3 (band 0.0 to 1.0)
+stator screw 3: plate over the head: 0.0 mm3 (band 0.0 to 1.0)
+stator screw 4: plate over the head: 0.0 mm3 (band 0.0 to 1.0)
+PCB button head to lid: 0.35 (band 0.2 to 2.0)
+PCB screw tip to rotor: 1.20 (band 0.5 to 5.0)
+lid seat gap (lid to plate): 0.00 (band 0.0 to 0.05)
+plug radial clearance in the housing bore: 0.30 (band 0.25 to 0.35)
+wall, lid pilot to stator counterbore: 1.45 (band 1.35 to 3.0)
+rib width at r 36: 4.00 (band 1.35 to 6.0)
+cell at r 36 is empty: 0.0 mm3 (band 0.0 to 1.0)
+floor under that cell (fraction solid): 1.00 (band 0.99 to 1.0)
+plate thickness: 14.40 (band 14.349999999999998 to 14.45)
+rear plate solids: 1 (band 1 to 1)
+radial M3 thread length in the plate: 4.92 (band 4.0 to 6.0)
+plate print: motor face on the bed. rim ledge 3.05 mm wide sits 12.4 mm above the bed, unsupported: support under the rim only
+plate print: named bridge, hex-bore roof at z 7.85: d21.1 span with a d11 hole
+plate print: radial M3 holes are horizontal d2.5, top arch only
+sun-1 flange to partition labyrinth, radial: 0.50 (band 0.4 to 0.6)
+sun-1 flange steel outside the rotor screw head: 4.10 (band 1.35 to 5.0)
+sun-1 rotor screw thread in the rotor: 3.00 (band 2.5 to 4.5)
+sun-1 rotor screw tip to stator envelope: 1.50 (band 0.3 to 3.0)
+C1 rear washer to sun-1 flange: 1.41 (band 0.5 to 3.0)
+C1 rear washer bore outside the labyrinth bore: 0.50 (band 0.3 to 2.0)
+ring-2 seated in the cartridge bore: 0.00 (band 0.0 to 0.05)
+ring-2 to rear 61813 outer ring: 0.30 (band 0.2 to 1.0)
+ring-2 to front 61813 outer ring: 0.30 (band 0.2 to 1.0)
+planet-2 to ring-2 mesh gap: 0.04 (band 0.01 to 0.06)
+ring-2 dowel 1 captured by the housing bore: 0.07 (band 0.0 to 0.3)
+ring-2 dowel 1 depth in the ring: 3.57 (band 2.5 to 4.0)
+ring-2 dowel 2 captured by the housing bore: 0.07 (band 0.0 to 0.3)
+ring-2 dowel 2 depth in the ring: 3.57 (band 2.5 to 4.0)
+housing M3 thread wall to the spigot bore: 1.00 (band 0.9 to 3.0)
+ring-1 dowel 1 steel to the tooth roots (r 37.0): 2.53 (band 2.0 to 4.0)
+ring-1 dowel 1 below the housing outside: 2.48 (band 1.0 to 5.0)
+ring-1 dowel 2 steel to the tooth roots (r 37.0): 2.53 (band 2.0 to 4.0)
+ring-1 dowel 2 below the housing outside: 2.48 (band 1.0 to 5.0)
+carrier-2 front pin hole open past the pin end: 0.0 mm3 (band 0.0 to 1.0)
+pin-2 length in the front half (H7 slip): 6.00 (band 5.5 to 6.5)
+assembly: 41 steps, sweep every 0.5 mm, keys 40 mm long
+  [motor] rear plate on the bench, motor face up: clear
+  [motor] shim pack onto the plate: clear
+  [motor] motor onto the shims, lead exit inside the arc slot: clear
+  [motor] 4 x M4 stator screws from the rear: clear; key -z reaches (0.0 mm3)
+  [motor] sun-1 onto the rotor hub: clear
+  [motor] 4 x M2 sun-1 screws from the front: clear; key +z reaches (0.0 mm3)
+  [c1] carrier-1 rear half on the bench: clear
+  [c1] planet-1 gears with needles and washers: clear
+  [c1] planet-1 pins pressed from the front (R7 in the rear half): clear
+  [c1] carrier-1 front half and sun-2 onto the pins (H7): clear
+  [c1] 3 x M3 carrier-1 screws: clear; key +z reaches (0.0 mm3)
+  [c2r] carrier-2 rear half on the bench: clear
+  [c2r] rear 61813 pressed onto the hub from the rear: clear
+  [c2r] planet-2 pins pressed from the front (R7, onto the shoulder): clear
+  [c2r] planet-2 gears with needles and washers: clear
+  [c2f] carrier-2 front half on the bench, arm face down: clear
+  [c2f] front 61813 pressed onto the hub from the rear: clear
+  [cart] cartridge on the bench: clear
+  [cart] cartridge dowels pressed from the rear: clear
+  [cart] ring-2 into the d85 bore from the front: clear
+  [cart] 2 radial ring-2 dowels (drilled through cartridge and ring together): clear; key radial reaches (0.0 mm3)
+  [cart] carrier-2 rear sub-assembly from the rear: clear
+  [cart] carrier-2 front sub-assembly from the front, onto the pins: clear
+  [cart] 3 x M4 carrier-2 screws: clear; key +z reaches (0.0 mm3)
+  [main] housing on the bench, front up: clear
+  [main] ring-1 into the housing from the front (housing warm): clear
+  [main] 2 radial ring-1 dowels (drilled and reamed through housing and ring together): clear; key radial reaches (0.0 mm3)
+  [main] carrier-1 rear thrust washer: clear
+  [main] motor sub-assembly from the rear: clear
+  [main] 8 x M3 radial plate screws: clear; key radial reaches (0.0 mm3)
+  [main] carrier-1 sub-assembly from the front: planets find sun-1 and ring-1: clear
+  [main] carrier-1 front thrust washer: clear
+  [main] wave spring onto ring-1: clear
+  [main] cartridge sub-assembly from the front: sun-2 finds planet-2: clear
+  [main] 8 x M3 cartridge screws: clear; key +z reaches (0.0 mm3)
+  [main] front cover and hall sensor: clear
+  [main] 8 x M2.5 cover screws: clear; key +z reaches (0.0 mm3)
+  [main] encoder board and chip from the rear: clear
+  [main] 4 x M3 button board screws: clear; key -z reaches (0.0 mm3)
+  [main] encoder lid from the rear: clear
+  [main] 4 x M2 lid screws: clear; key -z reaches (0.0 mm3)
+  service, everything fitted: part 34 screws reachable (0.0 mm3)
+  service, everything fitted: part 43 screws reachable (0.0 mm3)
+  service, everything fitted: part 47 screws reachable (0.0 mm3)
+  service, everything fitted: part 9 screws reachable (0.0 mm3)
+  service, everything fitted: part 2 screws reachable (0.0 mm3)
+axial room, rear 61813 inner ring toward ring-2: 0.80 (band 0.75 to 3.0)
+axial room, front 61813 inner ring toward ring-2: 0.80 (band 0.75 to 3.0)
+  (C3 axial play per bearing is 0.16-0.22 mm, worst stack 0.27, calc section 4)
+cover lip on the front 61813 outer ring: 0.00 (band 0.0 to 0.05)
+lead slot clear at r 30 from 145.5 to 214.5 deg; lead cover 11.0 mm = +/-10.6 deg; 8 motor positions, worst lead offset 22.5 deg
+lead slot margin, any lead angle: 1.4 deg (band 0.0 to 90.0)
+wall, stator counterbore at 180 to the lead arc: 1.40 (band 1.35 to 3.0)
+rear plate solid mass: 71.9 g PETG (band 0 to 75)
+rear plate in 6082-T6 at this shape: 153 g. Rev 1.4 plate: 132 g PETG, 280 g 6082
+print pieces solid PETG: 493 g (machined parts printed solid for the fit check). no infill estimate
+metal actuator modelled: 2416 g + motor 336 g = 2752 g (plate counted as 6082-T6)
+envelope: d100.0 x 99.9 mm long (Rev 1.4: 103.9)
+bed: 01 Encoder lid 6082-T6 D59.8x2: 59 x 60 x 2 mm
+bed: 08 Rear mount plate PETG print (D100 rim + D93.9 plug, hollow): 99 x 100 x 14 mm
+bed: 15 Housing one-piece 6082-T6: 100 x 100 x 86 mm
+bed: 16 Ring-1 90T m0.8 (C45): 85 x 85 x 15 mm
+bed: 18 Sun-1 18T m0.8 flanged pinion D45, 4xM3 on D31 (C45): 45 x 45 x 18 mm
+bed: 21 Carrier-1 rear plate + posts (C45): 60 x 60 x 14 mm
+bed: 22 Carrier-1 front plate + Sun-2 18T m1 (C45): 60 x 60 x 24 mm
+bed: 24.1 Planet-1 36T m0.8 (C45): 30 x 30 x 10 mm
+bed: 24.2 Planet-1 36T m0.8 (C45): 30 x 30 x 10 mm
+bed: 24.3 Planet-1 36T m0.8 (C45): 30 x 30 x 10 mm
+bed: 32 Carrier-2 rear half (hub D65 + posts, C45): 67 x 65 x 21 mm
+bed: 33 Bearing cartridge, straight D85 bore (C45): 100 x 100 x 32 mm
+bed: 49 Ring-2 72T m1 D85 ring: 84 x 84 x 10 mm
+bed: 36.1 Planet-2 27T m1 (C45): 29 x 29 x 10 mm
+bed: 36.2 Planet-2 27T m1 (C45): 29 x 29 x 10 mm
+bed: 36.3 Planet-2 27T m1 (C45): 29 x 29 x 10 mm
+bed: 42 Carrier-2 front half + output flange D78 (C45): 78 x 78 x 14 mm
+bed: 45 Front cover / bearing retainer 6082-T6: 100 x 100 x 3 mm
+bed: 51.1 Fit coupon d85.0-85.15-85.3 bore (61813 OD, ring-2): 93 x 93 x 9 mm
+bed: 51.2 Fit coupon d65.0-64.85-64.7 boss (61813 bore): 65 x 65 x 9 mm
+bed: 51.3 Fit coupon d12 and d8 holes at -0.1 0 +0.1 +0.2: 64 x 22 x 6 mm
+bed plate 1: 4 pieces
+bed plate 2: 5 pieces
+bed plate 3: 12 pieces
+not run: finite-element check, a print on the machine

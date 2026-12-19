@@ -1,0 +1,164 @@
+01: ok   Ø59.8 boss on the axis
+01: ok   Ø32 hole on the axis
+01: ok   face at z 0
+01: ok   face at z 0.5
+01: ok   face at z 2
+01: ok   4 × Ø2.2 on PCD Ø54
+01: ok   cable slot: -2 to 2
+01: ok   notch: -7.5 to 7.5
+01: scale 2:1, notes bottom y 56
+01: ok   no text sits on a part edge or section hatching
+15: ok   Ø100 boss on the axis
+15: ok   Ø94.5 hole on the axis
+15: ok   Ø46 hole on the axis
+15: ok   Ø85 hole on the axis
+15: ok   Ø88 hole on the axis
+15: ok   face at z 0
+15: ok   face at z 42.4
+15: ok   face at z 44.9
+15: ok   face at z 62.1
+15: ok   face at z 86.4
+15: ok   8 × Ø3 on PCD Ø93
+15: ok   8 × Ø3.2 cylinder (found 8)
+15: ok   cooling slot length z: 13 to 33
+15: ok   10 × Ø3 cylinder (found 10)
+15: ok   tapped Ø3 (mates 16 Ring-1 90T m0.8 (C45)): thread class M3-6H on the sheet
+15: ok   Ø85 (mates 16 Ring-1 90T m0.8 (C45)): toleranced on the sheet
+15: ok   Ø88 (mates 33 Bearing cartridge, straight D85 bore (C45)): toleranced on the sheet
+15: ok   'NOTE 9' points at an existing note (sheet has 11)
+15: ok   'NOTE 10' points at an existing note (sheet has 11)
+15: scale 1:1, notes bottom y 16
+15: ok   no text sits on a part edge or section hatching
+16: ok   Ø85 boss on the axis
+16: ok   face at z 0
+16: ok   face at z 15.35
+16: ok   2 × Ø3 cylinder (found 2)
+16: ok   Ø3 (mates 15 Housing one-piece 6082-T6, 17.1 Dowel D3x8 ring-1 radial,): toleranced on the sheet
+16: ok   Ø85 (mates 15 Housing one-piece 6082-T6): toleranced on the sheet
+16: ok   'NOTE 9' points at an existing note (sheet has 9)
+16: scale 1:1, notes bottom y 42
+16: ok   no text sits on a part edge or section hatching
+18: ok   Ø45 boss on the axis
+18: ok   Ø12 boss on the axis
+18: ok   Ø18 hole on the axis
+18: ok   Ø3.5 hole on the axis
+18: ok   face at z 0
+18: ok   face at z 0.5
+18: ok   face at z 3
+18: ok   face at z 7.8
+18: ok   face at z 18.2
+18: ok   4 × Ø3.2 on PCD Ø31
+18: ok   'NOTE 8' points at an existing note (sheet has 9)
+18: scale 2:1, notes bottom y 46
+18: ok   no text sits on a part edge or section hatching
+21: ok   Ø60 boss on the axis
+21: ok   Ø18 hole on the axis
+21: ok   face at z 0
+21: ok   face at z 3
+21: ok   face at z 14
+21: ok   3 × Ø8 on PCD Ø43.2
+21: ok   3 × Ø3 on PCD Ø44
+21: ok   tapped Ø3 (mates 23.1 Screw M3x10 CSK carrier-1): thread class M3-6H on the sheet
+21: ok   Ø8 (mates 26.1 Planet pin-1 D8x17 h6 52100, 26.2 Planet pin-1 D8x17 h6): toleranced on the sheet
+21: scale 2:1, notes bottom y 51
+21: ok   no text sits on a part edge or section hatching
+22: ok   Ø60 boss on the axis
+22: ok   Ø14 boss on the axis
+22: ok   Ø19 hole on the axis
+22: ok   face at z 0
+22: ok   face at z 1.2
+22: ok   face at z 3
+22: ok   face at z 14
+22: ok   face at z 24
+22: ok   3 × Ø8 on PCD Ø43.2
+22: ok   3 × Ø3.2 on PCD Ø44
+22: ok   Ø8 (mates 26.1 Planet pin-1 D8x17 h6 52100, 26.2 Planet pin-1 D8x17 h6): toleranced on the sheet
+22: scale 2:1, notes bottom y 46
+22: ok   no text sits on a part edge or section hatching
+24: ok   Ø12 hole on the axis
+24: ok   face at z 0
+24: ok   face at z 10
+24: ok   Ø12 (mates 25.1 HK0810 needle bearing): toleranced on the sheet
+24: scale 2:1, notes bottom y 41
+24: ok   no text sits on a part edge or section hatching
+32: ok   Ø65 boss on the axis
+32: ok   Ø23 hole on the axis
+32: ok   face at z 0
+32: ok   face at z 3
+32: ok   face at z 4
+32: ok   face at z 10
+32: ok   face at z 21
+32: ok   3 × Ø8 on PCD Ø45
+32: ok   3 × Ø3 on PCD Ø45
+32: ok   3 × Ø4 on PCD Ø54
+32: ok   tapped Ø4 (mates 43.1 Screw M4x16 SHCS carrier-2 halves): thread class M4-6H on the sheet
+32: ok   Ø8 (mates 38.1 Planet pin-2 D8x23 h6 52100, 38.2 Planet pin-2 D8x23 h6): toleranced on the sheet
+32: ok   Ø65 (mates 31 Rear 61813-2Z (floating outer ring) inner ring): toleranced on the sheet
+32: scale 2:1, notes bottom y 42
+32: ok   no text sits on a part edge or section hatching
+33: ok   Ø88 boss on the axis
+33: ok   Ø100 boss on the axis
+33: ok   Ø85 hole on the axis
+33: ok   face at z 0
+33: ok   face at z 24
+33: ok   face at z 31.5
+33: ok   face at z 28.3
+33: ok   8 × Ø3.4 on PCD Ø93
+33: ok   8 × Ø2.5 on PCD Ø93.2
+33: ok   2 × Ø4 on PCD Ø94
+33: ok   2 × Ø3 cylinder (found 2)
+33: ok   tapped Ø2.5 (mates 47.1 Screw M2.5x6 CSK cover->cartridge): thread class M2.5-6H on the sheet
+33: ok   Ø3 (mates 49 Ring-2 72T m1 D85 ring, 50.1 Dowel D3x5 ring-2 radial, 50): toleranced on the sheet
+33: ok   Ø4 (mates 35.1 Dowel D4x8 cartridge anti-rotation, 35.2 Dowel D4x8 car): toleranced on the sheet
+33: ok   Ø85 (mates 31 Rear 61813-2Z (floating outer ring) outer ring, 41 Front ): toleranced on the sheet
+33: ok   Ø88 (mates 15 Housing one-piece 6082-T6): toleranced on the sheet
+33: ok   'NOTE 7' points at an existing note (sheet has 11)
+33: ok   'NOTE 8' points at an existing note (sheet has 11)
+33: scale 1:1, notes bottom y 28
+33: ok   no text sits on a part edge or section hatching
+36: ok   Ø12 hole on the axis
+36: ok   face at z 0
+36: ok   face at z 10
+36: ok   Ø12 (mates 37.1 HK0810 needle bearing): toleranced on the sheet
+36: scale 2:1, notes bottom y 41
+36: ok   no text sits on a part edge or section hatching
+42: ok   Ø65 boss on the axis
+42: ok   Ø78 boss on the axis
+42: ok   Ø40 hole on the axis
+42: ok   Ø36 hole on the axis
+42: ok   Ø18 hole on the axis
+42: ok   face at z 0
+42: ok   face at z 6
+42: ok   face at z 7.5
+42: ok   face at z 10.5
+42: ok   face at z 12
+42: ok   face at z 14
+42: ok   3 × Ø8 on PCD Ø45
+42: ok   3 × Ø4.5 on PCD Ø54
+42: ok   6 × Ø5 on PCD Ø52
+42: ok   1 × Ø3 cylinder (found 1)
+42: ok   Ø3 (mates 44 Homing magnet D3x2 radial (in flange rim)): toleranced on the sheet
+42: ok   Ø8 (mates 38.1 Planet pin-2 D8x23 h6 52100, 38.2 Planet pin-2 D8x23 h6): toleranced on the sheet
+42: ok   Ø65 (mates 41 Front 61813-2RS1 (located outer ring) inner ring): toleranced on the sheet
+42: scale 1:1, notes bottom y 36
+42: ok   no text sits on a part edge or section hatching
+45: ok   Ø100 boss on the axis
+45: ok   Ø80 hole on the axis
+45: ok   face at z 0
+45: ok   face at z 3
+45: ok   8 × Ø6.2 on PCD Ø93
+45: ok   8 × Ø2.7 on PCD Ø93.2
+45: scale 1:1, notes bottom y 56
+45: ok   no text sits on a part edge or section hatching
+49: ok   Ø85 boss on the axis
+49: ok   face at z 0
+49: ok   face at z 10.4
+49: ok   2 × Ø3 cylinder (found 2)
+49: ok   Ø3 (mates 33 Bearing cartridge, straight D85 bore (C45), 50.1 Dowel D3): toleranced on the sheet
+49: ok   Ø85 (mates 33 Bearing cartridge, straight D85 bore (C45)): toleranced on the sheet
+49: ok   'NOTE 8' points at an existing note (sheet has 10)
+49: ok   'NOTE 9' points at an existing note (sheet has 10)
+49: scale 1:1, notes bottom y 41
+49: ok   no text sits on a part edge or section hatching
+
+all dimensions found on the solids
