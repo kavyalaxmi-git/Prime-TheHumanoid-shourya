@@ -1,0 +1,152 @@
+
+=== process: ideal  (hole -0.0, od +0.0, flank +0.0 mm)
+mesh                 backlash drawn  backlash made  tip clr drawn  tip clr made  radial approach  result
+-------------------  --------------  -------------  -------------  ------------  ---------------  ------
+stage 1 sun-planet   0.050           +0.050         0.200          +0.200        0.000            runs  
+stage 1 planet-ring  0.050           +0.050         0.200          +0.200        0.000            runs  
+stage 2 sun-planet   0.050           +0.050         0.250          +0.250        0.000            runs  
+stage 2 planet-ring  0.050           +0.050         0.250          +0.250        0.000            runs  
+stage    coaxial  assembly (zs+zr)/n  planet-planet gap  flank growth that locks
+-------  -------  ------------------  -----------------  -----------------------
+stage 1  yes      yes                 7.01               0.0235                 
+stage 2  yes      yes                 9.97               0.0235                 
+joint                            hole/shaft drawn  clr min  clr max  clr at entry  push N  predicted   reported                     
+-------------------------------  ----------------  -------  -------  ------------  ------  ----------  -----------------------------
+ring-1 in housing                85/85             +0.000   +0.000   +0.000                snug        pressed, no hammer           
+ring-2 in cartridge              85/84.4           +0.600   +0.600   +0.600                snug        hammer (ring-2 or its dowels)
+cartridge spigot in housing      89/89             +0.000   +0.000   +0.000                snug        hammer                       
+plate plug in housing            94.5/93.9         +0.600   +0.600   +0.600                snug        hammer                       
+61813 OD in cartridge bore       85/85             +0.000   +0.015   +0.000                snug        no hammer                    
+61813 bore on carrier-2 hubs     65/65             -0.015   +0.000   -0.015        446     press tool  no hammer                    
+HK0810 cup in planet bore        12/12             +0.000   +0.000   +0.000                snug        no hammer                    
+planet pin in rear carrier (R7)  8/8               +0.000   +0.009   +0.000                snug        hammer                       
+carrier front half on pins (H7)  8/8               +0.000   +0.009   +0.000                snug        hammer                       
+ring-2 radial dowel d3           3/3               -0.008   -0.002   -0.008        81      hand press  hammer (ring-2 or its dowels)
+ring-1 dowel d3 in 3.0 slot      3/3               -0.008   -0.002   -0.008                press       no hammer                    
+cartridge dowel d4 in 4.0 slot   4/4               -0.012   -0.004   -0.012                press       hammer (with the cartridge)  
+
+=== process: good  (hole -0.1, od +0.05, flank +0.025 mm)
+mesh                                    backlash drawn  backlash made  tip clr drawn  tip clr made  radial approach  result
+--------------------------------------  --------------  -------------  -------------  ------------  ---------------  ------
+stage 1 sun-planet                      0.050           -0.003         0.200          +0.150        0.000            LOCK  
+stage 1 planet-ring                     0.050           -0.032         0.200          +0.110        0.040            LOCK  
+  ring pressed: 0.5 MPa, teeth move in                                                              0.040                  
+stage 2 sun-planet                      0.050           -0.003         0.250          +0.200        0.000            LOCK  
+stage 2 planet-ring                     0.050           -0.003         0.250          +0.200        0.000            LOCK  
+stage    coaxial  assembly (zs+zr)/n  planet-planet gap  flank growth that locks
+-------  -------  ------------------  -----------------  -----------------------
+stage 1  yes      yes                 7.01               0.0235                 
+stage 2  yes      yes                 9.97               0.0235                 
+joint                            hole/shaft drawn  clr min  clr max  clr at entry  push N  predicted   reported                     
+-------------------------------  ----------------  -------  -------  ------------  ------  ----------  -----------------------------
+ring-1 in housing                85/85             -0.150   -0.150   -0.250        564     press tool  pressed, no hammer           
+ring-2 in cartridge              85/84.4           +0.450   +0.450   +0.350                snug        hammer (ring-2 or its dowels)
+cartridge spigot in housing      89/89             -0.150   -0.150   -0.350        391     press tool  hammer                       
+plate plug in housing            94.5/93.9         +0.450   +0.450   +0.350                snug        hammer                       
+61813 OD in cartridge bore       85/85             -0.100   -0.085   -0.200        147     hand press  no hammer                    
+61813 bore on carrier-2 hubs     65/65             -0.065   -0.050   -0.165        1933    press tool  no hammer                    
+HK0810 cup in planet bore        12/12             -0.100   -0.100   -0.100        1514    press tool  no hammer                    
+planet pin in rear carrier (R7)  8/8               -0.100   -0.091   -0.100        1220    press tool  hammer                       
+carrier front half on pins (H7)  8/8               -0.100   -0.091   -0.200        1220    press tool  hammer                       
+ring-2 radial dowel d3           3/3               -0.108   -0.102   -0.108        1098    press tool  hammer (ring-2 or its dowels)
+ring-1 dowel d3 in 3.0 slot      3/3               -0.108   -0.102   -0.108                hammer      no hammer                    
+cartridge dowel d4 in 4.0 slot   4/4               -0.112   -0.104   -0.112                hammer      hammer (with the cartridge)  
+
+=== process: typical  (hole -0.2, od +0.1, flank +0.05 mm)
+mesh                                    backlash drawn  backlash made  tip clr drawn  tip clr made  radial approach  result
+--------------------------------------  --------------  -------------  -------------  ------------  ---------------  ------
+stage 1 sun-planet                      0.050           -0.056         0.200          +0.100        0.000            LOCK  
+stage 1 planet-ring                     0.050           -0.115         0.200          +0.020        0.080            LOCK  
+  ring pressed: 0.9 MPa, teeth move in                                                              0.080                  
+stage 2 sun-planet                      0.050           -0.056         0.250          +0.150        0.000            LOCK  
+stage 2 planet-ring                     0.050           -0.056         0.250          +0.150        0.000            LOCK  
+stage    coaxial  assembly (zs+zr)/n  planet-planet gap  flank growth that locks
+-------  -------  ------------------  -----------------  -----------------------
+stage 1  yes      yes                 7.01               0.0235                 
+stage 2  yes      yes                 9.97               0.0235                 
+joint                            hole/shaft drawn  clr min  clr max  clr at entry  push N  predicted         reported                     
+-------------------------------  ----------------  -------  -------  ------------  ------  ----------------  -----------------------------
+ring-1 in housing                85/85             -0.300   -0.300   -0.600        1128    press tool        pressed, no hammer           
+ring-2 in cartridge              85/84.4           +0.300   +0.300   -0.000                snug + entry lip  hammer (ring-2 or its dowels)
+cartridge spigot in housing      89/89             -0.300   -0.300   -0.900        782     press tool        hammer                       
+plate plug in housing            94.5/93.9         +0.300   +0.300   -0.000                snug + entry lip  hammer                       
+61813 OD in cartridge bore       85/85             -0.200   -0.185   -0.500        294     press tool        no hammer                    
+61813 bore on carrier-2 hubs     65/65             -0.115   -0.100   -0.415        3420    press tool        no hammer                    
+HK0810 cup in planet bore        12/12             -0.200   -0.200   -0.200        3029    press tool        no hammer                    
+planet pin in rear carrier (R7)  8/8               -0.200   -0.191   -0.200        2441    press tool        hammer                       
+carrier front half on pins (H7)  8/8               -0.200   -0.191   -0.500        2441    press tool        hammer                       
+ring-2 radial dowel d3           3/3               -0.208   -0.202   -0.208        2115    press tool        hammer (ring-2 or its dowels)
+ring-1 dowel d3 in 3.0 slot      3/3               -0.208   -0.202   -0.208                hammer            no hammer                    
+cartridge dowel d4 in 4.0 slot   4/4               -0.212   -0.204   -0.212                hammer            hammer (with the cartridge)  
+
+=== process: poor  (hole -0.3, od +0.2, flank +0.1 mm)
+mesh                                    backlash drawn  backlash made  tip clr drawn  tip clr made  radial approach  result
+--------------------------------------  --------------  -------------  -------------  ------------  ---------------  ------
+stage 1 sun-planet                      0.050           -0.163         0.200          +0.000        0.000            LOCK  
+stage 1 planet-ring                     0.050           -0.260         0.200          -0.134        0.134            LOCK  
+  ring pressed: 1.5 MPa, teeth move in                                                              0.134                  
+stage 2 sun-planet                      0.050           -0.163         0.250          +0.050        0.000            LOCK  
+stage 2 planet-ring                     0.050           -0.163         0.250          +0.050        0.000            LOCK  
+stage    coaxial  assembly (zs+zr)/n  planet-planet gap  flank growth that locks
+-------  -------  ------------------  -----------------  -----------------------
+stage 1  yes      yes                 7.01               0.0235                 
+stage 2  yes      yes                 9.97               0.0235                 
+joint                            hole/shaft drawn  clr min  clr max  clr at entry  push N  predicted         reported                     
+-------------------------------  ----------------  -------  -------  ------------  ------  ----------------  -----------------------------
+ring-1 in housing                85/85             -0.500   -0.500   -1.100        1880    press tool        pressed, no hammer           
+ring-2 in cartridge              85/84.4           +0.100   +0.100   -0.500                snug + entry lip  hammer (ring-2 or its dowels)
+cartridge spigot in housing      89/89             -0.500   -0.500   -1.700        1303    press tool        hammer                       
+plate plug in housing            94.5/93.9         +0.100   +0.100   -0.500                snug + entry lip  hammer                       
+61813 OD in cartridge bore       85/85             -0.300   -0.285   -0.900        442     press tool        no hammer                    
+61813 bore on carrier-2 hubs     65/65             -0.215   -0.200   -0.815        6394    press tool        no hammer                    
+HK0810 cup in planet bore        12/12             -0.300   -0.300   -0.300        4543    press tool        no hammer                    
+planet pin in rear carrier (R7)  8/8               -0.300   -0.291   -0.300        3661    press tool        hammer                       
+carrier front half on pins (H7)  8/8               -0.300   -0.291   -0.900        3661    press tool        hammer                       
+ring-2 radial dowel d3           3/3               -0.308   -0.302   -0.308        3133    press tool        hammer (ring-2 or its dowels)
+ring-1 dowel d3 in 3.0 slot      3/3               -0.308   -0.302   -0.308                hammer            no hammer                    
+cartridge dowel d4 in 4.0 slot   4/4               -0.312   -0.304   -0.312                hammer            hammer (with the cartridge)  
+
+=== process: steel  (ISO codes)
+mesh                                    backlash drawn  backlash made  tip clr drawn  tip clr made  radial approach  result
+--------------------------------------  --------------  -------------  -------------  ------------  ---------------  ------
+stage 1 sun-planet                      0.050           +0.050         0.200          +0.200        0.000            runs  
+stage 1 planet-ring                     0.050           +0.048         0.200          +0.198        0.002            runs  
+  ring pressed: 1.7 MPa, teeth move in                                                              0.002                  
+stage 2 sun-planet                      0.050           +0.050         0.250          +0.250        0.000            runs  
+stage 2 planet-ring                     0.050           +0.050         0.250          +0.250        0.000            runs  
+steel tolerance stack (ISO 1328 grade runout, pin true position, ring coaxiality, heat-treat distortion of the ring teeth)
+mesh                 ring distortion  radial errors wc  backlash min wc  backlash min rss  result       
+-------------------  ---------------  ----------------  ---------------  ----------------  -------------
+stage 1 sun-planet   -                0.0393            +0.0214          +0.0332           runs         
+stage 1 planet-ring  0.000            0.0610            +0.0056          +0.0272           runs         
+stage 1 sun-planet   -                0.0393            +0.0214          +0.0332           runs         
+stage 1 planet-ring  0.010            0.0710            -0.0017          +0.0261           LOCK possible
+stage 1 sun-planet   -                0.0393            +0.0214          +0.0332           runs         
+stage 1 planet-ring  0.020            0.0810            -0.0089          +0.0229           LOCK possible
+stage 1 sun-planet   -                0.0393            +0.0214          +0.0332           runs         
+stage 1 planet-ring  0.030            0.0910            -0.0162          +0.0184           LOCK possible
+stage 2 sun-planet   -                0.0399            +0.0210          +0.0330           runs         
+stage 2 planet-ring  0.000            0.0609            +0.0057          +0.0272           runs         
+stage 2 sun-planet   -                0.0399            +0.0210          +0.0330           runs         
+stage 2 planet-ring  0.010            0.0709            -0.0016          +0.0261           LOCK possible
+stage 2 sun-planet   -                0.0399            +0.0210          +0.0330           runs         
+stage 2 planet-ring  0.020            0.0809            -0.0089          +0.0230           LOCK possible
+stage 2 sun-planet   -                0.0399            +0.0210          +0.0330           runs         
+stage 2 planet-ring  0.030            0.0909            -0.0161          +0.0184           LOCK possible
+stage    coaxial  assembly (zs+zr)/n  planet-planet gap  flank growth that locks
+-------  -------  ------------------  -----------------  -----------------------
+stage 1  yes      yes                 7.01               0.0235                 
+stage 2  yes      yes                 9.97               0.0235                 
+joint                            hole/shaft drawn  clr min  clr max  clr at entry  push N  predicted   reported
+-------------------------------  ----------------  -------  -------  ------------  ------  ----------  --------
+ring-1 in housing                85/85             -0.018   +0.019   -0.018        1029    press tool          
+ring-2 in cartridge              85/85             +0.000   +0.005   +0.000                slides              
+cartridge spigot in housing      89/89             +0.012   +0.069   +0.012                slides              
+61813 OD in cartridge bore       85/85             +0.003   +0.040   +0.003                slides              
+61813 bore on carrier-2 hubs     65/65             -0.021   +0.007   -0.021        1737    press tool          
+HK0810 cup in planet bore        12/12             -0.020   -0.009   -0.020        1505    press tool          
+planet pin in rear carrier (R7)  8/8               -0.028   -0.004   -0.028        7389    press tool          
+carrier front half on pins (H7)  8/8               +0.000   +0.024   +0.000                slides              
+ring-2 radial dowel d3           3/3               -0.008   +0.008   -0.008        1759    press tool          
+ring-1 dowel d3 in 3.0 slot      3/3               -0.008   +0.008   -0.008                press               
+cartridge dowel d4 in 4.0 slot   4/4               -0.012   +0.008   -0.012                press               

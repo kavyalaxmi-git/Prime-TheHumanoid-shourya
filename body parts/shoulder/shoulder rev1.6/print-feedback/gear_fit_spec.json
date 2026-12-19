@@ -1,0 +1,280 @@
+{
+ "_about": "Shoulder rev 1.6 as drawn in cad/gen_actuator_3mf.py (2026-12-02 export). Sizes are the STL sizes. 'reported' is the 2026-12-19 PLA build on the P2S. Steel keys follow the VAYN-SH16 milling drawings. length / hub_od / shaft_id feed the push-force estimate; a hole in a plate uses hub_od = 3 x d (approximation). Dowels in open slots have no force estimate.",
+ "material": "PLA",
+ "stages": [
+  {
+   "name": "stage 1",
+   "zs": 18,
+   "zp": 36,
+   "zr": 90,
+   "m": 0.8,
+   "n": 3,
+   "ds": 0.025,
+   "ring_joint": "ring-1 in housing",
+   "ring_root_d": 74.0,
+   "housing_od": 100.0,
+   "ring_material": "20MnCr5",
+   "housing_material": "6082-T6",
+   "steel_tol": {
+    "grade": 8,
+    "pin_tp": 0.02,
+    "ring_coax": 0.03,
+    "distortion_cases": [
+     0.0,
+     0.01,
+     0.02,
+     0.03
+    ]
+   }
+  },
+  {
+   "name": "stage 2",
+   "zs": 18,
+   "zp": 27,
+   "zr": 72,
+   "m": 1.0,
+   "n": 3,
+   "ds": 0.025,
+   "ring_joint": "ring-2 in cartridge",
+   "ring_root_d": 74.5,
+   "housing_od": 89.0,
+   "ring_material": "20MnCr5",
+   "housing_material": "20MnCr5",
+   "steel_tol": {
+    "grade": 8,
+    "pin_tp": 0.02,
+    "ring_coax": 0.03,
+    "distortion_cases": [
+     0.0,
+     0.01,
+     0.02,
+     0.03
+    ]
+   }
+  }
+ ],
+ "joints": [
+  {
+   "name": "ring-1 in housing",
+   "hole": 85.0,
+   "shaft": 85.0,
+   "reported": "pressed, no hammer",
+   "steel": {
+    "hole_code": "K6",
+    "shaft_code": "h5",
+    "hole_mat": "6082-T6",
+    "shaft_mat": "20MnCr5",
+    "mu": 0.15
+   },
+   "length": 15.35,
+   "hub_od": 100.0,
+   "shaft_id": 74.0,
+   "shaft_bed_leads": true
+  },
+  {
+   "name": "ring-2 in cartridge",
+   "hole": 85.0,
+   "shaft": 84.4,
+   "reported": "hammer (ring-2 or its dowels)",
+   "steel": {
+    "shaft": 85.0,
+    "hole_band_um": [
+     0,
+     0
+    ],
+    "shaft_band_um": [
+     -5,
+     0
+    ],
+    "hole_mat": "20MnCr5",
+    "shaft_mat": "20MnCr5",
+    "mu": 0.15
+   },
+   "length": 10.4,
+   "hub_od": 89.0,
+   "shaft_id": 74.5,
+   "shaft_bed_leads": true
+  },
+  {
+   "name": "cartridge spigot in housing",
+   "hole": 89.0,
+   "shaft": 89.0,
+   "reported": "hammer",
+   "steel": {
+    "hole_code": "G7",
+    "shaft_code": "h6",
+    "hole_mat": "6082-T6",
+    "shaft_mat": "20MnCr5",
+    "mu": 0.15
+   },
+   "length": 24.0,
+   "hub_od": 100.0,
+   "shaft_id": 85.0,
+   "shaft_bed_leads": true,
+   "hole_bed_entry": true
+  },
+  {
+   "name": "plate plug in housing",
+   "hole": 94.5,
+   "shaft": 93.9,
+   "reported": "hammer",
+   "steel": {
+    "skip": true,
+    "mu": 0.15
+   },
+   "length": 12.4,
+   "hub_od": 100.0,
+   "shaft_id": 87.9,
+   "shaft_bed_leads": true
+  },
+  {
+   "name": "61813 OD in cartridge bore",
+   "hole": 85.0,
+   "shaft": 85.0,
+   "shaft_bought": true,
+   "shaft_band_um": [
+    -15,
+    0
+   ],
+   "reported": "no hammer",
+   "steel": {
+    "hole_band_um": [
+     3,
+     25
+    ],
+    "hole_mat": "20MnCr5",
+    "shaft_mat": "100Cr6",
+    "mu": 0.15
+   },
+   "length": 10.0,
+   "hub_od": 89.0,
+   "shaft_id": 80.3,
+   "shaft_mat": "100Cr6",
+   "hole_bed_entry": true
+  },
+  {
+   "name": "61813 bore on carrier-2 hubs",
+   "hole": 65.0,
+   "shaft": 65.0,
+   "hole_bought": true,
+   "hole_band_um": [
+    -15,
+    0
+   ],
+   "reported": "no hammer",
+   "steel": {
+    "shaft_band_um": [
+     -7,
+     6
+    ],
+    "hole_mat": "100Cr6",
+    "shaft_mat": "20MnCr5",
+    "mu": 0.15
+   },
+   "length": 10.0,
+   "hub_od": 71.4,
+   "shaft_id": 23.0,
+   "hole_mat": "100Cr6",
+   "shaft_bed_leads": true
+  },
+  {
+   "name": "HK0810 cup in planet bore",
+   "hole": 12.0,
+   "shaft": 12.0,
+   "shaft_bought": true,
+   "reported": "no hammer",
+   "steel": {
+    "hole_band_um": [
+     -20,
+     -9
+    ],
+    "hole_mat": "20MnCr5",
+    "shaft_mat": "100Cr6",
+    "mu": 0.15
+   },
+   "length": 10.0,
+   "hub_od": 24.5,
+   "shaft_id": 11.0,
+   "shaft_mat": "100Cr6"
+  },
+  {
+   "name": "planet pin in rear carrier (R7)",
+   "hole": 8.0,
+   "shaft": 8.0,
+   "shaft_bought": true,
+   "shaft_code": "h6",
+   "reported": "hammer",
+   "steel": {
+    "hole_band_um": [
+     -28,
+     -13
+    ],
+    "hole_mat": "20MnCr5",
+    "shaft_mat": "100Cr6",
+    "mu": 0.15
+   },
+   "length": 6.0,
+   "hub_od": 24.0,
+   "shaft_mat": "100Cr6"
+  },
+  {
+   "name": "carrier front half on pins (H7)",
+   "hole": 8.0,
+   "shaft": 8.0,
+   "shaft_bought": true,
+   "shaft_code": "h6",
+   "reported": "hammer",
+   "steel": {
+    "hole_code": "H7",
+    "hole_mat": "20MnCr5",
+    "shaft_mat": "100Cr6",
+    "mu": 0.15
+   },
+   "length": 6.0,
+   "hub_od": 24.0,
+   "shaft_mat": "100Cr6",
+   "hole_bed_entry": true
+  },
+  {
+   "name": "ring-2 radial dowel d3",
+   "hole": 3.0,
+   "shaft": 3.0,
+   "shaft_bought": true,
+   "shaft_code": "m6",
+   "reported": "hammer (ring-2 or its dowels)",
+   "steel": {
+    "hole_code": "H7",
+    "hole_mat": "20MnCr5",
+    "shaft_mat": "100Cr6",
+    "mu": 0.15
+   },
+   "length": 5.0,
+   "hub_od": 9.0,
+   "shaft_mat": "100Cr6"
+  },
+  {
+   "name": "ring-1 dowel d3 in 3.0 slot",
+   "hole": 3.0,
+   "shaft": 3.0,
+   "shaft_bought": true,
+   "shaft_code": "m6",
+   "reported": "no hammer",
+   "steel": {
+    "hole_code": "H7",
+    "mu": 0.15
+   }
+  },
+  {
+   "name": "cartridge dowel d4 in 4.0 slot",
+   "hole": 4.0,
+   "shaft": 4.0,
+   "shaft_bought": true,
+   "shaft_code": "m6",
+   "reported": "hammer (with the cartridge)",
+   "steel": {
+    "hole_code": "H7",
+    "mu": 0.15
+   }
+  }
+ ]
+}
