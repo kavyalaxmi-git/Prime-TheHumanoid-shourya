@@ -43,9 +43,13 @@ def extract(path, out_dir, only=None):
     for name, *_ in entries(path):
         if name.endswith("/") or (only and not any(o in name for o in only)):
             continue
-        dest = os.path.join(out_dir, *name.replace("\\", "/").split("/"))
-        if not os.path.abspath(dest).startswith(os.path.abspath(out_dir)):
-            continue  # zip-slip guard
+        parts = name.replace("\\", "/").split("/")
+        if parts[0] == "" or ":" in parts[0]:
+            continue  # absolute or drive-letter member name
+        root = os.path.normcase(os.path.realpath(out_dir))
+        dest = os.path.join(out_dir, *parts)
+        if os.path.commonpath([root, os.path.normcase(os.path.realpath(dest))]) != root:
+            continue  # zip-slip guard: the member would land outside out_dir
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, "wb") as f:
             f.write(read(path, name))
